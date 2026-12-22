@@ -1,0 +1,10 @@
+{
+  "name": "NEUROVIDEO AI",
+  "short_name": "NEUROVIDEO",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090812",
+  "theme_color": "#090812",
+  "description": "AI video creation studio prototype",
+  "icons": []
+}
